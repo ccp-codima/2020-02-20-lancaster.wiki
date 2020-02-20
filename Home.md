@@ -15,3 +15,13 @@ Green notes:
 - Helpful tutors
 
 Pink notes:
+- Could be quicker to get started e.f. get people to open Sage notepad from desktop
+- start was slow getting everyone's Sages working but I don't think <further writing unclear>
+- There is a lot to take in if one starts from scratch (I had never used Sage before, and barely any Python)
+- The installation of Sage app seemed to require an extra step which wasn't mentioned on the instructions (if I'm not mistaken); would it be possible to add more notes on the lessons (about commands)?
+- More examples/guidance re syntax e.g. indenting and Pythonisms; types - for the exercises, a list of types would be helpful (e.g. for those who don't know Python types)
+- Once on Jupyter would have liked a faster pace and seeing more features
+- More time explaining the intricacies of the types and function
+- Better awareness of where the audience is, the instructor's activity seemed independent of the students
+- More instructor-student interactivity
+- The collaborative document didn't work!
