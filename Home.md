@@ -109,3 +109,12 @@ Welcome to the 2020-02-20-lancaster wiki!
 - Very useful for researchers
 
 ### Pink notes
+- The SageMath session was pitched at too high a level; the mathematical backdrop was often distracting for the Sage aspect
+- Lack of focus on how to write code; too much time spent on providing a maths context
+- The maths were not of my type of maths; perhaps taking examples that we can use with our maths classes might be better
+- Would have liked working through classes [AK: presumably, Python classes] to be slower (a lot harder to learn than syntax for plots etc)
+- Not enough time to cover all the interesting stuff! (I am biased...) (Also it might have been a bit easier for me as I had already encountered classes in Python)
+- Went on at end got a little to <unreadable>. i.e. last bit was really fast. Could ask to look at lessons <unreadable>.
+- Another day to cover everything on syllabus
+- More algebra applications could help
+- More time to cover SageMath content
