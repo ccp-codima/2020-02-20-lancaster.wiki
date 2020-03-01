@@ -35,9 +35,9 @@ Welcome to the 2020-02-20-lancaster wiki!
 - Could have asked people to learn a bunch of basic commands ahead of time & they have more active learning using these commands to solve problems
 
 
-## Feedback from SageMath Part 1 (Instuctor: Fredrik Strömberg)
+## Feedback from SageMath Part 1 (Instructor: Fredrik Strömberg)
 
-### Green notes:
+### Green notes
 - Notebooks cover a broad range of concepts from both Python/Jupyter and SageMath
 - Notebooks are as the whole well designed, even if more detail would be useful in parts
 - Lots of work went into the workbooks!
@@ -49,7 +49,7 @@ Welcome to the 2020-02-20-lancaster wiki!
 - First contact with the Sage environment
 - Helpful tutors
 
-### Pink notes:
+### Pink notes
 - Could be quicker to get started e.f. get people to open Sage notepad from desktop
 - start was slow getting everyone's Sages working but I don't think <further writing unclear>
 - There is a lot to take in if one starts from scratch (I had never used Sage before, and barely any Python)
@@ -60,3 +60,17 @@ Welcome to the 2020-02-20-lancaster wiki!
 - Better awareness of where the audience is, the instructor's activity seemed independent of the students
 - More instructor-student interactivity
 - The collaborative document didn't work!
+
+# Day 2
+
+## Feedback from Git lesson (Instructor: Alexander Konovalov)
+
+### Green notes
+
+### Pink notes
+
+## Feedback from SageMath Part 2 (Instructor: Fredrik Strömberg)
+
+### Green notes
+
+### Pink notes
