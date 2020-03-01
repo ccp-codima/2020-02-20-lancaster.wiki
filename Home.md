@@ -1,8 +1,27 @@
 Welcome to the 2020-02-20-lancaster wiki!
 
-Feedback from SageMath Part 1
+# Day 1
 
-Green notes:
+## Feedback from Unix shell lesson (Instructor: Alexander Konovalov)
+
+### Green notes
+- Really well organised! Pitched exactly at the level I was hoping for
+- Good to learn about common, useful utils and common flags/options with 'real' examples
+- I found lots of things great! Particularly learning about grep, and the bit where the data was automatically input to `goostats` (and with the times displayed)
+- Examples were really thought out
+- Hands on exercises
+- Explanation of `.sh` script writing, `>`, `>>`
+- Being shown how to write shell scripts
+- Shell scripts; exercises in the 1st half
+- Writing shell scripts
+- Enjoyed learning new Unix commands
+- I liked the idea of using sticky notes to summon help! Might use that in my own classes
+- Etherpad works well to keep track of commands
+- Everything was useful!
+
+## Feedback from SageMath Part 1
+
+### Green notes:
 - Notebooks cover a broad range of concepts from both Python/Jupyter and SageMath
 - Notebooks are as the whole well designed, even if more detail would be useful in parts
 - Lots of work went into the workbooks!
