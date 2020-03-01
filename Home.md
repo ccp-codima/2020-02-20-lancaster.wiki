@@ -82,6 +82,17 @@ Welcome to the 2020-02-20-lancaster wiki!
 
 ### Pink notes
 
+- Earlier references to 'branch' may confuse beginners
+- Branch part could of being explained more
+- Having notes in the lesson about forking & pull request
+- not a criticism of the workshop, but git can be confusing!
+- It's going a bit too fast for my very limited IT skills
+- Got a bit lost at the end when forking. Not clear what terminal commands were required
+- I got a bit lost with branching. Things went a bit quickly at this stage, considering that it is inherently complicated (keeping track of multiple branches etc).
+- How do you create a binder?
+- Pacing was still an issue
+- Nothing
+
 ## Feedback from SageMath Part 2 (Instructor: Fredrik Strömberg)
 
 ### Green notes
