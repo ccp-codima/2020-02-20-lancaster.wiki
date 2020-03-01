@@ -19,7 +19,23 @@ Welcome to the 2020-02-20-lancaster wiki!
 - Etherpad works well to keep track of commands
 - Everything was useful!
 
-## Feedback from SageMath Part 1
+### Pink notes
+- Be able to see more of your history of commands on the screen
+- Download & install packages as we had to do with SageMath
+- Pipes and filters -> go a bit slower
+- At some point you changed middle.sh, putting in the `#!` line so that you could use it like a command (I think). I got a bit lost at that point.
+- Too slow in the first part and maybe too fast second part; I would love to know how to put all similar files, say, `.pdf` in one folder
+- More slower explanation of scripts, especially variable arguments with `#@`, permissions. Could refer to keyword "regular expressions" for those interested in `grep`, `find`
+- More explanation on some <unreadable>
+- A little slow at the start
+- Was a little quick towards the end
+- Pace was a bit fast in the second half
+- It was a but fast in the second half
+- Pace of second half was very quick. Sometimes hard to keep up
+- Could have asked people to learn a bunch of basic commands ahead of time & they have more active learning using these commands to solve problems
+
+
+## Feedback from SageMath Part 1 (Instuctor: Fredrik Strömberg)
 
 ### Green notes:
 - Notebooks cover a broad range of concepts from both Python/Jupyter and SageMath
@@ -33,7 +49,7 @@ Welcome to the 2020-02-20-lancaster wiki!
 - First contact with the Sage environment
 - Helpful tutors
 
-Pink notes:
+### Pink notes:
 - Could be quicker to get started e.f. get people to open Sage notepad from desktop
 - start was slow getting everyone's Sages working but I don't think <further writing unclear>
 - There is a lot to take in if one starts from scratch (I had never used Sage before, and barely any Python)
