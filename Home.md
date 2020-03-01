@@ -66,6 +66,19 @@ Welcome to the 2020-02-20-lancaster wiki!
 ## Feedback from Git lesson (Instructor: Alexander Konovalov)
 
 ### Green notes
+- Practice with collaborating is very good idea
+- Practice collaborating was very useful; displaying features of GitHub such as manage access to invite collaborators, fork, pull requests, issues, branches (checkout); Help staff were very attentive
+- It was great to get a quick walkthrough of the basic functionality of GitHub
+- Really useful introduction to GitHub and pleased that I now have an account ready to use that I'm familiar with
+- It was a very nice refresh on use of github. In the future it would be nice get the participants to work together on a project, doing different jobs and merging the final files at the end
+- This git version control will be very useful
+- The subject (Git & GitHub) may be useful for future use!
+- Really helped clarify how git works - very happy
+- Enjoyed everything - it was clear and well delivered
+- Great lesson - everything clear and helpful
+- Good overall pacing of lessons
+- Excellent workshop overall
+- Covered a lot!
 
 ### Pink notes
 
