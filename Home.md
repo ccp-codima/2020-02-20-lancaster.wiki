@@ -96,5 +96,16 @@ Welcome to the 2020-02-20-lancaster wiki!
 ## Feedback from SageMath Part 2 (Instructor: Fredrik Strömberg)
 
 ### Green notes
+- Instructors were friendly and get to answering questions
+- Will certainly use Jupyter from now on for all my Sage code
+- Learned a lot about actually **computing** things in Python (not just basic trig stuff etc)
+- Good demonstrations of Sage applications
+- Workbooks were very well done
+- Great pace; multiple subjects with variety of examples
+- Great amount and variety of content, examples useful builtin functions
+- Good selection of material covered. Appreciate availability of notes
+- Large amount of resources
+- Some useful hands-on practice
+- Very useful for researchers
 
 ### Pink notes
