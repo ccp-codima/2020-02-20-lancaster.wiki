@@ -2,7 +2,7 @@ Welcome to the 2020-02-20-lancaster wiki!
 
 # Day 1
 
-## Feedback from Unix shell lesson (Instructor: Alexander Konovalov)
+## Feedback from Unix shell lesson (Instructor: Olexandr Konovalov)
 
 ### Green notes
 - Really well organised! Pitched exactly at the level I was hoping for
@@ -63,7 +63,7 @@ Welcome to the 2020-02-20-lancaster wiki!
 
 # Day 2
 
-## Feedback from Git lesson (Instructor: Alexander Konovalov)
+## Feedback from Git lesson (Instructor: Olexandr Konovalov)
 
 ### Green notes
 - Practice with collaborating is very good idea
